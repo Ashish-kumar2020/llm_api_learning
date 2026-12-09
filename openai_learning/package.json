@@ -1,0 +1,24 @@
+{
+  "name": "openai_learning",
+  "version": "1.0.0",
+  "main": "index.js",
+  
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.71.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
